@@ -1,0 +1,512 @@
+=== 1. POST /api/auth/register (Seller) (HTTP 201) ===
+{
+  "success": true,
+  "message": "Registration successful.",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjJhODVkNWVkMDM0MzY3YTdkYTcwYyIsImVtYWlsIjoiZXhwMl9zZWxsZXJfMTc5NzQzMzQzNjg4NkBnZWFyc2hhcmUuaW4iLCJyb2xlIjoiU2VsbGVyIiwiaWF0IjoxNzk3NDMzNDM3LCJleHAiOjE3OTgwMzgyMzd9._1D-7AuxsI44Ff6SbrkJ0Fz89NKXaTVPc1rwQpdi-8Y",
+  "user": {
+    "id": "6b22a85d5ed034367a7da70c",
+    "fullName": "Meera Raj",
+    "email": "exp2_seller_1797433436886@gearshare.in",
+    "mobileNumber": "9876500111",
+    "address": "T Nagar, Chennai",
+    "location": "Chennai",
+    "role": "Seller",
+    "createdAt": "2026-12-16T15:03:57.030Z"
+  }
+}
+
+=== 2. POST /api/auth/register (Buyer) (HTTP 201) ===
+{
+  "success": true,
+  "message": "Registration successful.",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjJhODVkNWVkMDM0MzY3YTdkYTcwZCIsImVtYWlsIjoiZXhwMl9idXllcl8xNzk3NDMzNDM2ODg2QGdlYXJzaGFyZS5pbiIsInJvbGUiOiJCdXllciIsImlhdCI6MTc5NzQzMzQzNywiZXhwIjoxNzk4MDM4MjM3fQ.giJmxb_dKX8_IMNHt8KsN11DLcpjot2YakVuq069gcY",
+  "user": {
+    "id": "6b22a85d5ed034367a7da70d",
+    "fullName": "Suriya B",
+    "email": "exp2_buyer_1797433436886@gearshare.in",
+    "mobileNumber": "9123400222",
+    "address": "Avinashi Road, Tiruppur",
+    "location": "Tiruppur",
+    "role": "Buyer",
+    "createdAt": "2026-12-16T15:03:57.107Z"
+  }
+}
+
+=== 3. POST /api/tools (HTTP 201) ===
+{
+  "success": true,
+  "message": "Tool added successfully",
+  "data": {
+    "_id": "6b22a85d5ed034367a7da70e",
+    "name": "Angle Grinder",
+    "description": "850W compact angle grinder with safety guard.",
+    "category": "Power Tools",
+    "rentalPrice": 280,
+    "location": "Coimbatore",
+    "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+    "availability": "Available",
+    "sellerId": {
+      "_id": "6b22a85d5ed034367a7da70c",
+      "fullName": "Meera Raj",
+      "email": "exp2_seller_1797433436886@gearshare.in",
+      "mobileNumber": "9876500111",
+      "role": "Seller",
+      "address": "T Nagar, Chennai",
+      "location": "Chennai"
+    },
+    "createdAt": "2026-12-16T15:03:57.116Z",
+    "updatedAt": "2026-12-16T15:03:57.116Z",
+    "__v": 0
+  }
+}
+
+=== 4. GET /api/tools (HTTP 200) ===
+{
+  "success": true,
+  "count": 6,
+  "data": [
+    {
+      "_id": "6b22a85d5ed034367a7da70e",
+      "name": "Angle Grinder",
+      "description": "850W compact angle grinder with safety guard.",
+      "category": "Power Tools",
+      "rentalPrice": 280,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a85d5ed034367a7da70c",
+        "fullName": "Meera Raj",
+        "email": "exp2_seller_1797433436886@gearshare.in",
+        "mobileNumber": "9876500111",
+        "role": "Seller",
+        "address": "T Nagar, Chennai",
+        "location": "Chennai"
+      },
+      "createdAt": "2026-12-16T15:03:57.116Z",
+      "updatedAt": "2026-12-16T15:03:57.116Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5609",
+      "name": "Cleaning Machine",
+      "description": "High-pressure washer ideal for driveways, patios, vehicles, and exterior surfaces.",
+      "category": "Cleaning",
+      "rentalPrice": 300,
+      "location": "Erode",
+      "imageUrl": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=80",
+      "availability": "Limited",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.779Z",
+      "updatedAt": "2026-12-16T14:49:47.779Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5608",
+      "name": "Power Saw",
+      "description": "Heavy-duty circular power saw with 185mm blade for accurate timber cutting.",
+      "category": "Power Tools",
+      "rentalPrice": 350,
+      "location": "Tiruppur",
+      "imageUrl": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.777Z",
+      "updatedAt": "2026-12-16T14:49:47.777Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5607",
+      "name": "Lawn Mower",
+      "description": "Electric rotary lawn mower with adjustable cutting height and grass collection box.",
+      "category": "Gardening",
+      "rentalPrice": 450,
+      "location": "Chennai",
+      "imageUrl": "https://gogogarden.dk/images/blog/hvornaar-maa-man-slaa-graes-alt-om-regler-og-hensyn-til-din-graesplaene-og-naboerne-wide.png",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.772Z",
+      "updatedAt": "2026-12-16T14:49:47.772Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5606",
+      "name": "Electric Drill",
+      "description": "Cordless hammer drill with variable speed control for wood, masonry, and metal.",
+      "category": "Power Tools",
+      "rentalPrice": 250,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.770Z",
+      "updatedAt": "2026-12-16T14:49:47.770Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a48abf0b4b7c53fd5bc1",
+      "name": "Electric Drill",
+      "description": "Cordless hammer drill with variable speed control for wood and concrete.",
+      "category": "Power Tools",
+      "rentalPrice": 250,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a48abf0b4b7c53fd5bbf",
+        "fullName": "Karthik Rajan",
+        "email": "seller_1797432457996@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:47:38.706Z",
+      "updatedAt": "2026-12-16T14:47:38.706Z",
+      "__v": 0
+    }
+  ]
+}
+
+=== 5. GET /api/tools/category/Power Tools (HTTP 200) ===
+{
+  "success": true,
+  "category": "Power Tools",
+  "count": 4,
+  "data": [
+    {
+      "_id": "6b22a85d5ed034367a7da70e",
+      "name": "Angle Grinder",
+      "description": "850W compact angle grinder with safety guard.",
+      "category": "Power Tools",
+      "rentalPrice": 280,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a85d5ed034367a7da70c",
+        "fullName": "Meera Raj",
+        "email": "exp2_seller_1797433436886@gearshare.in",
+        "mobileNumber": "9876500111",
+        "role": "Seller",
+        "address": "T Nagar, Chennai",
+        "location": "Chennai"
+      },
+      "createdAt": "2026-12-16T15:03:57.116Z",
+      "updatedAt": "2026-12-16T15:03:57.116Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5608",
+      "name": "Power Saw",
+      "description": "Heavy-duty circular power saw with 185mm blade for accurate timber cutting.",
+      "category": "Power Tools",
+      "rentalPrice": 350,
+      "location": "Tiruppur",
+      "imageUrl": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.777Z",
+      "updatedAt": "2026-12-16T14:49:47.777Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a50b9d583cd5ad6e5606",
+      "name": "Electric Drill",
+      "description": "Cordless hammer drill with variable speed control for wood, masonry, and metal.",
+      "category": "Power Tools",
+      "rentalPrice": 250,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.770Z",
+      "updatedAt": "2026-12-16T14:49:47.770Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a48abf0b4b7c53fd5bc1",
+      "name": "Electric Drill",
+      "description": "Cordless hammer drill with variable speed control for wood and concrete.",
+      "category": "Power Tools",
+      "rentalPrice": 250,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a48abf0b4b7c53fd5bbf",
+        "fullName": "Karthik Rajan",
+        "email": "seller_1797432457996@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:47:38.706Z",
+      "updatedAt": "2026-12-16T14:47:38.706Z",
+      "__v": 0
+    }
+  ]
+}
+
+=== 6. GET /api/tools/:id (HTTP 200) ===
+{
+  "success": true,
+  "data": {
+    "_id": "6b22a85d5ed034367a7da70e",
+    "name": "Angle Grinder",
+    "description": "850W compact angle grinder with safety guard.",
+    "category": "Power Tools",
+    "rentalPrice": 280,
+    "location": "Coimbatore",
+    "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+    "availability": "Available",
+    "sellerId": {
+      "_id": "6b22a85d5ed034367a7da70c",
+      "fullName": "Meera Raj",
+      "email": "exp2_seller_1797433436886@gearshare.in",
+      "mobileNumber": "9876500111",
+      "role": "Seller",
+      "address": "T Nagar, Chennai",
+      "location": "Chennai"
+    },
+    "createdAt": "2026-12-16T15:03:57.116Z",
+    "updatedAt": "2026-12-16T15:03:57.116Z",
+    "__v": 0
+  }
+}
+
+=== 7. PUT /api/tools/:id (HTTP 200) ===
+{
+  "success": true,
+  "message": "Tool updated successfully",
+  "data": {
+    "_id": "6b22a85d5ed034367a7da70e",
+    "name": "Angle Grinder",
+    "description": "850W compact angle grinder with safety guard.",
+    "category": "Power Tools",
+    "rentalPrice": 300,
+    "location": "Coimbatore",
+    "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+    "availability": "Limited",
+    "sellerId": {
+      "_id": "6b22a85d5ed034367a7da70c",
+      "fullName": "Meera Raj",
+      "email": "exp2_seller_1797433436886@gearshare.in",
+      "mobileNumber": "9876500111",
+      "role": "Seller",
+      "address": "T Nagar, Chennai",
+      "location": "Chennai"
+    },
+    "createdAt": "2026-12-16T15:03:57.116Z",
+    "updatedAt": "2026-12-16T15:03:57.151Z",
+    "__v": 0
+  }
+}
+
+=== 8. POST /api/bookings (HTTP 201) ===
+{
+  "success": true,
+  "message": "Rental booking created successfully",
+  "data": {
+    "_id": "6b22a85d5ed034367a7da70f",
+    "toolId": {
+      "_id": "6b22a85d5ed034367a7da70e",
+      "name": "Angle Grinder",
+      "category": "Power Tools",
+      "rentalPrice": 300,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Limited"
+    },
+    "buyerId": {
+      "_id": "6b22a85d5ed034367a7da70d",
+      "fullName": "Suriya B",
+      "email": "exp2_buyer_1797433436886@gearshare.in",
+      "mobileNumber": "9123400222",
+      "role": "Buyer",
+      "address": "Avinashi Road, Tiruppur",
+      "location": "Tiruppur"
+    },
+    "sellerId": {
+      "_id": "6b22a85d5ed034367a7da70c",
+      "fullName": "Meera Raj",
+      "email": "exp2_seller_1797433436886@gearshare.in",
+      "mobileNumber": "9876500111",
+      "role": "Seller",
+      "address": "T Nagar, Chennai",
+      "location": "Chennai"
+    },
+    "startDate": "2026-12-20T00:00:00.000Z",
+    "endDate": "2026-12-23T00:00:00.000Z",
+    "numberOfDays": 3,
+    "totalAmount": 900,
+    "bookingStatus": "Booking Requested",
+    "createdAt": "2026-12-16T15:03:57.162Z",
+    "updatedAt": "2026-12-16T15:03:57.162Z",
+    "__v": 0
+  }
+}
+
+=== 9. GET /api/bookings (HTTP 200) ===
+{
+  "success": true,
+  "count": 1,
+  "data": [
+    {
+      "_id": "6b22a85d5ed034367a7da70f",
+      "toolId": {
+        "_id": "6b22a85d5ed034367a7da70e",
+        "name": "Angle Grinder",
+        "category": "Power Tools",
+        "rentalPrice": 300,
+        "location": "Coimbatore",
+        "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+        "availability": "Limited"
+      },
+      "buyerId": {
+        "_id": "6b22a85d5ed034367a7da70d",
+        "fullName": "Suriya B",
+        "email": "exp2_buyer_1797433436886@gearshare.in",
+        "mobileNumber": "9123400222",
+        "role": "Buyer",
+        "address": "Avinashi Road, Tiruppur",
+        "location": "Tiruppur"
+      },
+      "sellerId": {
+        "_id": "6b22a85d5ed034367a7da70c",
+        "fullName": "Meera Raj",
+        "email": "exp2_seller_1797433436886@gearshare.in",
+        "mobileNumber": "9876500111",
+        "role": "Seller",
+        "address": "T Nagar, Chennai",
+        "location": "Chennai"
+      },
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "endDate": "2026-12-23T00:00:00.000Z",
+      "numberOfDays": 3,
+      "totalAmount": 900,
+      "bookingStatus": "Booking Requested",
+      "createdAt": "2026-12-16T15:03:57.162Z",
+      "updatedAt": "2026-12-16T15:03:57.162Z",
+      "__v": 0
+    }
+  ]
+}
+
+=== 10. PUT /api/bookings/:id (HTTP 200) ===
+{
+  "success": true,
+  "message": "Booking updated successfully",
+  "data": {
+    "_id": "6b22a85d5ed034367a7da70f",
+    "toolId": {
+      "_id": "6b22a85d5ed034367a7da70e",
+      "name": "Angle Grinder",
+      "category": "Power Tools",
+      "rentalPrice": 300,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Limited"
+    },
+    "buyerId": {
+      "_id": "6b22a85d5ed034367a7da70d",
+      "fullName": "Suriya B",
+      "email": "exp2_buyer_1797433436886@gearshare.in",
+      "mobileNumber": "9123400222",
+      "role": "Buyer",
+      "address": "Avinashi Road, Tiruppur",
+      "location": "Tiruppur"
+    },
+    "sellerId": {
+      "_id": "6b22a85d5ed034367a7da70c",
+      "fullName": "Meera Raj",
+      "email": "exp2_seller_1797433436886@gearshare.in",
+      "mobileNumber": "9876500111",
+      "role": "Seller",
+      "address": "T Nagar, Chennai",
+      "location": "Chennai"
+    },
+    "startDate": "2026-12-20T00:00:00.000Z",
+    "endDate": "2026-12-23T00:00:00.000Z",
+    "numberOfDays": 3,
+    "totalAmount": 900,
+    "bookingStatus": "Booking Accepted",
+    "createdAt": "2026-12-16T15:03:57.162Z",
+    "updatedAt": "2026-12-16T15:03:57.177Z",
+    "__v": 0
+  }
+}
+
+=== 11. DELETE /api/bookings/:id (HTTP 200) ===
+{
+  "success": true,
+  "message": "Booking deleted successfully",
+  "data": {
+    "id": "6b22a85d5ed034367a7da70f"
+  }
+}
+
+=== 12. DELETE /api/tools/:id (HTTP 200) ===
+{
+  "success": true,
+  "message": "Tool deleted successfully",
+  "data": {
+    "id": "6b22a85d5ed034367a7da70e",
+    "name": "Angle Grinder"
+  }
+}
+
+=== 13. Invalid MongoDB ID (400) (HTTP 400) ===
+{
+  "success": false,
+  "message": "Invalid MongoDB tool ID format"
+}

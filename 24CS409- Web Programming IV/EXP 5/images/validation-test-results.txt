@@ -1,0 +1,54 @@
+=== 1. Empty Registration Form Errors (7 fields) ===
+{
+  "fullName": "Full Name is required.",
+  "email": "Email address is required.",
+  "mobileNumber": "Mobile number is required.",
+  "address": "Address is required.",
+  "password": "Password is required.",
+  "confirmPassword": "Confirm Password is required.",
+  "role": "Please select a role (Buyer or Seller)."
+}
+
+=== 2. Short Name, Invalid Email, Invalid Mobile, Short Password (<8), Password Mismatch ===
+{
+  "fullName": "Full Name must contain at least 3 characters.",
+  "email": "Please enter a valid email address.",
+  "mobileNumber": "Please enter a valid 10-digit mobile number.",
+  "password": "Password must contain at least 8 characters.",
+  "confirmPassword": "Passwords do not match."
+}
+
+=== 3. Valid Registration (0 errors) ===
+{}
+
+=== 4. Invalid Login Input ===
+{
+  "email": "Please enter a valid email address.",
+  "password": "Password is required."
+}
+
+=== 5. Invalid Add/Update Tool Form (Negative Price, Invalid URL, Missing Fields) ===
+{
+  "name": "Tool Name is required.",
+  "description": "Description is required.",
+  "category": "Category must be selected.",
+  "rentalPrice": "Rental price must be greater than zero.",
+  "location": "Location is required.",
+  "imageUrl": "Tool image must be a valid HTTP or HTTPS URL.",
+  "availability": "Availability must be selected."
+}
+
+=== 6. Invalid Rental Booking Dates (End <= Start) ===
+{
+  "endDate": "Rental End Date must be after Start Date."
+}
+
+=== 7. Unavailable Tool Booking Prevented ===
+{
+  "toolId": "Selected tool is unavailable and cannot be booked."
+}
+
+=== 8. Friendly Network Error Message ===
+{
+  "message": "Network error: Unable to connect to the GearShare server. Please verify the backend is running."
+}

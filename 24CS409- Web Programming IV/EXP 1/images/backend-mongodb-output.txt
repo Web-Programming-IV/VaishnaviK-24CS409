@@ -1,0 +1,21 @@
+=== EXP 1 Backend Terminal Execution Output ===
+Command: node server.js
+Working Directory: VaishnaviK-24CS409/24CS409- Web Programming IV/EXP 1/backend
+
+[dotenv] injected env (2) from .env
+MongoDB connected to gearshare
+Server running at http://localhost:5000
+
+=== GET http://localhost:5000/api/health ===
+{
+  "status": "GearShare backend is running",
+  "message": "Connected to GearShare Express API & MongoDB",
+  "database": "Connected"
+}
+
+=== GET http://localhost:5173/api/health (via Vite Proxy) ===
+{
+  "status": "GearShare backend is running",
+  "message": "Connected to GearShare Express API & MongoDB",
+  "database": "Connected"
+}

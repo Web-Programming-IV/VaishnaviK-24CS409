@@ -1,0 +1,184 @@
+=== 1. Seller Creates Tool (HTTP 201) ===
+{
+  "success": true,
+  "message": "Tool added successfully",
+  "data": {
+    "_id": "6b22a8625ed034367a7da712",
+    "name": "Pressure Washer Pro",
+    "description": "2000 PSI outdoor pressure washer for driveways and patios.",
+    "category": "Cleaning",
+    "rentalPrice": 350,
+    "location": "Coimbatore",
+    "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+    "availability": "Available",
+    "sellerId": {
+      "_id": "6b22a50b9d583cd5ad6e5604",
+      "fullName": "Karthik Rajan",
+      "email": "seller@gearshare.in",
+      "mobileNumber": "9876543210",
+      "role": "Seller",
+      "address": "RS Puram, Coimbatore",
+      "location": "Coimbatore"
+    },
+    "createdAt": "2026-12-16T15:04:02.707Z",
+    "updatedAt": "2026-12-16T15:04:02.707Z",
+    "__v": 0
+  }
+}
+
+=== 2. Explore Tools Search & Sort (HTTP 200) ===
+{
+  "success": true,
+  "count": 2,
+  "data": [
+    {
+      "_id": "6b22a50b9d583cd5ad6e5609",
+      "name": "Cleaning Machine",
+      "description": "High-pressure washer ideal for driveways, patios, vehicles, and exterior surfaces.",
+      "category": "Cleaning",
+      "rentalPrice": 300,
+      "location": "Erode",
+      "imageUrl": "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=80",
+      "availability": "Limited",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T14:49:47.779Z",
+      "updatedAt": "2026-12-16T14:49:47.779Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b22a8625ed034367a7da712",
+      "name": "Pressure Washer Pro",
+      "description": "2000 PSI outdoor pressure washer for driveways and patios.",
+      "category": "Cleaning",
+      "rentalPrice": 350,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available",
+      "sellerId": {
+        "_id": "6b22a50b9d583cd5ad6e5604",
+        "fullName": "Karthik Rajan",
+        "email": "seller@gearshare.in",
+        "mobileNumber": "9876543210",
+        "role": "Seller",
+        "address": "RS Puram, Coimbatore",
+        "location": "Coimbatore"
+      },
+      "createdAt": "2026-12-16T15:04:02.707Z",
+      "updatedAt": "2026-12-16T15:04:02.707Z",
+      "__v": 0
+    }
+  ]
+}
+
+=== 3. Buyer Creates Booking (4 days * 350 = 1400) (HTTP 201) ===
+{
+  "success": true,
+  "message": "Rental booking created successfully",
+  "data": {
+    "_id": "6b22a8625ed034367a7da713",
+    "toolId": {
+      "_id": "6b22a8625ed034367a7da712",
+      "name": "Pressure Washer Pro",
+      "category": "Cleaning",
+      "rentalPrice": 350,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available"
+    },
+    "buyerId": {
+      "_id": "6b22a50b9d583cd5ad6e5605",
+      "fullName": "Arun Kumar",
+      "email": "buyer@gearshare.in",
+      "mobileNumber": "9123456780",
+      "role": "Buyer",
+      "address": "Gandhipuram, Coimbatore",
+      "location": "Coimbatore"
+    },
+    "sellerId": {
+      "_id": "6b22a50b9d583cd5ad6e5604",
+      "fullName": "Karthik Rajan",
+      "email": "seller@gearshare.in",
+      "mobileNumber": "9876543210",
+      "role": "Seller",
+      "address": "RS Puram, Coimbatore",
+      "location": "Coimbatore"
+    },
+    "startDate": "2026-12-27T00:00:00.000Z",
+    "endDate": "2026-12-31T00:00:00.000Z",
+    "numberOfDays": 4,
+    "totalAmount": 1400,
+    "bookingStatus": "Booking Requested",
+    "createdAt": "2026-12-16T15:04:02.742Z",
+    "updatedAt": "2026-12-16T15:04:02.742Z",
+    "__v": 0
+  }
+}
+
+=== 4. Booking Completed After 4 Status Transitions (HTTP 200) ===
+{
+  "success": true,
+  "data": {
+    "_id": "6b22a8625ed034367a7da713",
+    "toolId": {
+      "_id": "6b22a8625ed034367a7da712",
+      "name": "Pressure Washer Pro",
+      "category": "Cleaning",
+      "rentalPrice": 350,
+      "location": "Coimbatore",
+      "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80",
+      "availability": "Available"
+    },
+    "buyerId": {
+      "_id": "6b22a50b9d583cd5ad6e5605",
+      "fullName": "Arun Kumar",
+      "email": "buyer@gearshare.in",
+      "mobileNumber": "9123456780",
+      "role": "Buyer",
+      "address": "Gandhipuram, Coimbatore",
+      "location": "Coimbatore"
+    },
+    "sellerId": {
+      "_id": "6b22a50b9d583cd5ad6e5604",
+      "fullName": "Karthik Rajan",
+      "email": "seller@gearshare.in",
+      "mobileNumber": "9876543210",
+      "role": "Seller",
+      "address": "RS Puram, Coimbatore",
+      "location": "Coimbatore"
+    },
+    "startDate": "2026-12-27T00:00:00.000Z",
+    "endDate": "2026-12-31T00:00:00.000Z",
+    "numberOfDays": 4,
+    "totalAmount": 1400,
+    "bookingStatus": "Completed",
+    "createdAt": "2026-12-16T15:04:02.742Z",
+    "updatedAt": "2026-12-16T15:04:02.782Z",
+    "__v": 0
+  }
+}
+
+=== 5. Seller Dashboard (Earnings & Stats) (HTTP 200) ===
+{
+  "totalTools": 5,
+  "totalRentals": 2,
+  "pendingRequests": 1,
+  "activeRentals": 0,
+  "completedRentals": 1,
+  "totalEarnings": 1400
+}
+
+=== 6. Buyer Dashboard (Bookings & Completed Rentals) (HTTP 200) ===
+{
+  "totalBookings": 2,
+  "activeRentals": 1,
+  "completedRentals": 1,
+  "upcomingReturns": 0
+}

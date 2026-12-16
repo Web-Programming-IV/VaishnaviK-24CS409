@@ -1,0 +1,121 @@
+=== 1. POST /api/auth/register (Seller) (HTTP 201) ===
+{
+  "success": true,
+  "message": "Registration successful.",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjJhODVkNWVkMDM0MzY3YTdkYTcxMCIsImVtYWlsIjoiand0X3NlbGxlcl8xNzk3NDMzNDM3MjU3QGdlYXJzaGFyZS5pbiIsInJvbGUiOiJTZWxsZXIiLCJpYXQiOjE3OTc0MzM0MzcsImV4cCI6MTc5ODAzODIzN30.cXJs2TKT-sks99wpjQ3h48RTkm2q0KRxh7P12o8y8TQ",
+  "user": {
+    "id": "6b22a85d5ed034367a7da710",
+    "fullName": "Karthik Seller",
+    "email": "jwt_seller_1797433437257@gearshare.in",
+    "mobileNumber": "9876543210",
+    "address": "RS Puram, Coimbatore",
+    "location": "RS Puram, Coimbatore",
+    "role": "Seller",
+    "createdAt": "2026-12-16T15:03:57.379Z"
+  }
+}
+
+=== 2. POST /api/auth/register (Buyer) (HTTP 201) ===
+{
+  "success": true,
+  "message": "Registration successful.",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjJhODVkNWVkMDM0MzY3YTdkYTcxMSIsImVtYWlsIjoiand0X2J1eWVyXzE3OTc0MzM0MzcyNTdAZ2VhcnNoYXJlLmluIiwicm9sZSI6IkJ1eWVyIiwiaWF0IjoxNzk3NDMzNDM3LCJleHAiOjE3OTgwMzgyMzd9.jf9rNvMd31RBx0LIP6bDevsG46gALs2RL3PbSVhP6L4",
+  "user": {
+    "id": "6b22a85d5ed034367a7da711",
+    "fullName": "Arun Buyer",
+    "email": "jwt_buyer_1797433437257@gearshare.in",
+    "mobileNumber": "9123456780",
+    "address": "Gandhipuram, Coimbatore",
+    "location": "Gandhipuram, Coimbatore",
+    "role": "Buyer",
+    "createdAt": "2026-12-16T15:03:57.447Z"
+  }
+}
+
+=== 3. POST /api/auth/login (Invalid Password -> 401) (HTTP 401) ===
+{
+  "success": false,
+  "message": "Invalid email or password."
+}
+
+=== 4. POST /api/auth/login (Valid Buyer Login + JWT) (HTTP 200) ===
+{
+  "success": true,
+  "message": "Login successful.",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjJhODVkNWVkMDM0MzY3YTdkYTcxMSIsImVtYWlsIjoiand0X2J1eWVyXzE3OTc0MzM0MzcyNTdAZ2VhcnNoYXJlLmluIiwicm9sZSI6IkJ1eWVyIiwiaWF0IjoxNzk3NDMzNDM3LCJleHAiOjE3OTgwMzgyMzd9.jf9rNvMd31RBx0LIP6bDevsG46gALs2RL3PbSVhP6L4",
+  "user": {
+    "id": "6b22a85d5ed034367a7da711",
+    "fullName": "Arun Buyer",
+    "email": "jwt_buyer_1797433437257@gearshare.in",
+    "mobileNumber": "9123456780",
+    "address": "Gandhipuram, Coimbatore",
+    "location": "Gandhipuram, Coimbatore",
+    "role": "Buyer",
+    "createdAt": "2026-12-16T15:03:57.447Z"
+  }
+}
+
+=== 5. GET /api/auth/profile (No Token -> 401) (HTTP 401) ===
+{
+  "success": false,
+  "message": "Access denied. Authorization Bearer token is missing."
+}
+
+=== 6. GET /api/auth/profile (Valid JWT -> 200) (HTTP 200) ===
+{
+  "success": true,
+  "message": "Protected profile retrieved successfully.",
+  "user": {
+    "id": "6b22a85d5ed034367a7da711",
+    "fullName": "Arun Buyer",
+    "email": "jwt_buyer_1797433437257@gearshare.in",
+    "mobileNumber": "9123456780",
+    "address": "Gandhipuram, Coimbatore",
+    "location": "Gandhipuram, Coimbatore",
+    "role": "Buyer",
+    "createdAt": "2026-12-16T15:03:57.447Z"
+  }
+}
+
+=== 7. GET /api/buyer/dashboard (Buyer Role -> 200) (HTTP 200) ===
+{
+  "success": true,
+  "user": {
+    "id": "6b22a85d5ed034367a7da711",
+    "fullName": "Arun Buyer",
+    "role": "Buyer"
+  },
+  "stats": {
+    "totalBookings": 0,
+    "activeRentals": 0,
+    "completedRentals": 0,
+    "upcomingReturns": 0
+  },
+  "bookings": []
+}
+
+=== 8. GET /api/seller/dashboard (Buyer Role Blocked -> 403) (HTTP 403) ===
+{
+  "success": false,
+  "message": "Access denied. Only Seller accounts can access this resource."
+}
+
+=== 9. GET /api/seller/dashboard (Seller Role -> 200) (HTTP 200) ===
+{
+  "success": true,
+  "user": {
+    "id": "6b22a85d5ed034367a7da710",
+    "fullName": "Karthik Seller",
+    "role": "Seller"
+  },
+  "stats": {
+    "totalTools": 0,
+    "totalRentals": 0,
+    "pendingRequests": 0,
+    "activeRentals": 0,
+    "completedRentals": 0,
+    "totalEarnings": 0
+  },
+  "tools": [],
+  "bookings": []
+}
