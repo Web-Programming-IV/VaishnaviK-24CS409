@@ -1,0 +1,14 @@
+﻿=== GearShare EXP 6 Full-Stack Integration Tests ===
+[PASS] Health check & MongoDB connected
+[PASS] Seller registration & JWT issued
+[PASS] Buyer registration & JWT issued
+[PASS] Protected profile retrieved
+[PASS] Seller added new tool
+[PASS] Seller updated tool rental price
+[PASS] Buyer restricted from seller-only tool creation (403)
+[PASS] Buyer created booking with server-side price calc (3 * 350 = 1050)
+[PASS] Buyer dashboard loaded from MongoDB
+[PASS] Seller dashboard loaded from MongoDB
+[PASS] Seller deleted test tool successfully
+=== EXP 6 tests finished ===
+

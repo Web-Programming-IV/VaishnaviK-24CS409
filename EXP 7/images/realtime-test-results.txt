@@ -1,0 +1,11 @@
+﻿=== GearShare EXP 7 Real-Time Socket.IO Tests ===
+[PASS] Authenticated Socket.IO connections established
+[PASS] Seller received real-time booking_created event
+[PASS] Buyer received real-time booking_accepted event
+[PASS] Buyer received real-time booking_rejected event
+[PASS] Unrelated user did NOT receive private booking notifications
+[PASS] Notification history & unreadCount persisted in MongoDB
+[PASS] Single notification marked as read
+[PASS] All notifications marked as read
+=== EXP 7 tests finished ===
+

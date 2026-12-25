@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: gearshare-backend
+    env: node
+    plan: free
+    rootDir: "24CS409- Web Programming IV/EXP 1/backend"
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CORS_ORIGIN
+        sync: false
