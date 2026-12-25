@@ -1,0 +1,11 @@
+﻿=== GearShare EXP 9 Advanced MongoDB Operations Tests ===
+[PASS] Pagination metadata returned (page, limit, totalCount, totalPages)
+[PASS] Sorting by price ascending (price_asc) works
+[PASS] Sorting by price descending (price_desc) works
+[PASS] Invalid price range (minPrice > maxPrice) rejected with 400
+[PASS] Invalid category filter rejected with 400
+[PASS] Invalid page number (0) rejected with 400
+[PASS] MongoDB aggregation endpoint (/api/tools/stats/summary) returned category, availability, seller & price stats
+Aggregation snapshot: {"totalTools":6,"minPrice":9,"maxPrice":450,"avgPrice":268}
+=== EXP 9 tests finished ===
+

@@ -1,0 +1,7 @@
+﻿=== GearShare EXP 8 MongoDB Data Display Tests ===
+[PASS] All tools retrieved dynamically from MongoDB
+[PASS] Category-wise tools retrieved from MongoDB
+[PASS] Individual tool details retrieved with seller info
+[PASS] Invalid MongoDB ObjectId handled gracefully (400)
+=== EXP 8 tests finished ===
+

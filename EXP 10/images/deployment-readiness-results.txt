@@ -1,0 +1,9 @@
+﻿=== GearShare EXP 10 Deployment Readiness Check ===
+[PASS] Frontend dist/index.html built
+[PASS] Frontend vercel.json present
+[PASS] Frontend .env.example present
+[PASS] Backend render.yaml present
+[PASS] Backend .env.example present
+[PASS] Backend .env.example uses safe placeholder JWT secret
+=== EXP 10 check finished ===
+
